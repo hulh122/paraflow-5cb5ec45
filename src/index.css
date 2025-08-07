@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@import "@fortawesome/fontawesome-free/css/all.css";
+
+/* App specific styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.4;
+  color: rgba(31, 41, 55, 1);
+  background-color: rgba(249, 250, 251, 1);
+}
+
+/* WasteWise Custom Styles */
+.streak-circle {
+  box-shadow: 0 0 0 4px rgba(255, 193, 7, 1);
+}
+
+.coupon-card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.camera-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.category-tab {
+  flex-grow: 1; 
+  flex-shrink: 1; 
+  flex-basis: 0%;
+}
+
+.capture-button {
+  border-color: white;
+  border-style: solid;
+  border-width: 4px;
+}
+
+.leaderboard-item:active {
+  transform: scale(0.98);
+}
+
+.coupon-card:active {
+  transform: scale(0.98);
+}
+
+.streak-day {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  width: 40px; 
+  height: 40px; 
+  border-radius: 50%;
+}
+
+.category-tab.active {
+  background-color: rgba(93, 187, 99, 1); 
+  color: white;
+}
+
+.search-input {
+  background-color: rgba(243, 244, 246, 1); 
+  border-radius: 9999px;
+}
+
+.badge {
+  display: flex; 
+  position: absolute; 
+  top: -6px; 
+  right: -6px; 
+  justify-content: center; 
+  align-items: center; 
+  height: 20px; 
+  min-width: 20px; 
+  border-radius: 10px; 
+  font-size: 10px; 
+  font-weight: 500;
+}
+
+.rank-badge {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  width: 28px; 
+  height: 28px; 
+  border-radius: 50%;
+}
+
+.streak-day-active {
+  background-color: rgba(93, 187, 99, 1); 
+  color: white;
+}
+
+.streak-day-inactive {
+  background-color: rgba(243, 244, 246, 1);
+}
+
+.nav-item {
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center;
+}
+
+.progress-bar {
+  background-color: rgba(229, 231, 235, 1); 
+  height: 8px; 
+  border-radius: 9999px;
+}
+
+.nav-icon {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: 24px; 
+  margin-bottom: 4px;
+}
+
+.progress-value {
+  background-color: rgba(93, 187, 99, 1); 
+  height: 100%; 
+  border-radius: 9999px;
+}
+
+/* Scan animation for camera interface */
+.scan-pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
